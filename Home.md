@@ -1,1 +1,1 @@
-Avichil Fourteen is a wooden gravitational petri net.
+Avichil Fourteen is a wooden gravitational petri net. It is based on the micro cellular structure of nine different timbers.
